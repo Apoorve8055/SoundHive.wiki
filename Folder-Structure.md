@@ -1,4 +1,4 @@
-# Folder Structure
+# Folder Structure of Client App - React.js
 
 The SoundHive application has the following folder structure:
 
