@@ -6,4 +6,4 @@ Here are all the wiki page links:
 * [Folder Structure](https://github.com/Apoorve8055/SoundHive/wiki/Folder-Structure)
 * [Module Design](https://github.com/Apoorve8055/SoundHive/wiki/Module-Design)
 * [Software Requirements Specification (SRS)](https://github.com/Apoorve8055/SoundHive/wiki/Software-Requirements-Specification-(SRS))
-* [The System Architecture Design for Sou](https://github.com/Apoorve8055/SoundHive/wiki/The-System-Architecture-Design-for-SoundHive)
+* [The System Architecture Design for SoundHive](https://github.com/Apoorve8055/SoundHive/wiki/The-System-Architecture-Design-for-SoundHive)
