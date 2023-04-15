@@ -6,7 +6,7 @@ Here's a list of All stories to achieve this project for front-end and backend d
 - [x] Create the Error page
 - [x] Create the Login page
 - [x] Create the registration page
-- [ ] Create the user dashboard page
+- [x] Create the user dashboard page
 - [ ] Implement the broadcasting now section on the dashboard page
 - [ ] Implement the join space feature
 - [ ] Implement the space creation feature
