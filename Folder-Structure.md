@@ -3,7 +3,7 @@
 The SoundHive application has the following folder structure:
 
 ```kotlin
-SoundHive/
+SoundHive-frontend/
 ├── public/
 │   ├── index.html
 │   ├── logo192.png
@@ -58,5 +58,43 @@ SoundHive/
 ├── package.json
 ├── README.md
 └── index.js
+
+```
+
+
+
+```
+soundhive-backend/
+├── src/
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── spaceController.js
+│   │   ├── userController.js
+│   │   └── ...
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Space.js
+│   │   ├── ...
+│   │   └── index.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── spaceRoutes.js
+│   │   ├── userRoutes.js
+│   │   └── ...
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   └── ...
+│   ├── utils/
+│   │   ├── sendEmail.js
+│   │   └── ...
+│   ├── app.js
+│   └── server.js
+├── node_modules/
+├── .env
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── README.md
+└── ...
 
 ```
